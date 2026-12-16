@@ -3,7 +3,7 @@
 
 package:
   name: r-productplots
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 537693c4bb5d0cc4ef9bd209c5a2b60fb6534358dd663e8110b5154ad8f0b6dc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
